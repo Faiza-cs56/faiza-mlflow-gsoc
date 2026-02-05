@@ -1,7 +1,12 @@
-# Faiza's MLflow GSoC Demo
+# My MLflow GSoC Practice
 
-**experiment.py** = my working MLflow code
+## What I built
+Basic MLflow tracking code with:
+- Iris dataset (sklearn) 
+- RandomForest model
+- Windows paths (`C:/Users/faiza/mlruns`)
 
-**Real proof:** I have `mlruns/` folder with logged experiments (82% accuracy)
+## Ready to run
+```bash
+python experiment.py
 
-**Windows laptop** - Islamabad, Jan 28, 2026
